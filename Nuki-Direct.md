@@ -1,8 +1,8 @@
-# How Nuki Direct works?
+## How Nuki Direct works?
 Placeholder placeholder placeholder
 
-# Prerequisites
+## Prerequisites
 Placeholder placeholder placeholder
 
-# Nuki Bridge configuration
+## Nuki Bridge configuration
 Placeholder placeholder placeholder
