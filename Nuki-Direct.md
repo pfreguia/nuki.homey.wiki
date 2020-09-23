@@ -1,4 +1,4 @@
-## How Nuki Direct works?
+## How does Nuki Direct work?
 Placeholder placeholder placeholder
 
 ## Prerequisites
