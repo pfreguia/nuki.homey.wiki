@@ -1,5 +1,5 @@
 # How Nuki Direct works?
 Placeholder placeholder placeholder
 
-# Find your Nuki Bridge configuration
+# Nuki Bridge parameters
 Placeholder placeholder placeholder
