@@ -6,7 +6,10 @@ But can Nuki devices also help Homey presence perform better? Yes, if presence i
 For example: 
 1) Homey can detect a beacon. A beacon is a small wearable device that repeatedly transmits the same Bluetooth Low Energy (BLE) signal at regular intervals.
 2) Homey can detect a smartphone connected to home Wi-Fi through network pings or TCP connections. 
+
 The proximity must be verified 24x7 and every now and then it can happen that Homey skips a beat (i.e. Homey marks a person as away because it missed a BLE advertisement or a network ping).
 Here come the Nuki door sensor. Homey may assume that a proximity device is no longer nearby but this must be confirmed by the Nuki Smart Lock door sensor: if the door hasn't been opened or closed in the last few minutes the person cannot be away!
+
+
  
 
