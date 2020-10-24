@@ -11,6 +11,7 @@ The proximity must be verified 24x7 and every now and then it can happen that Ho
 Here come the Nuki door sensor. Homey may assume that a proximity device is no longer nearby but this must be confirmed by the Nuki Smart Lock door sensor: if the door hasn't been opened or closed in the last few minutes, no one could have left home!
 Take a look at this flow:
 ![Example flow](https://user-images.githubusercontent.com/66266572/97070491-edb34480-15d8-11eb-8c0c-19e7b2602ca9.png)
+
 In this flow there is a new condition card that allows checking if the contact alarm (the Smart Lock door sensor) changed its state in the last n seconds. If this condition is met, we can safely assume that someone has really left home.
 This flow card is available in Nuki Direct since version v3.0.6.
 
